@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="https://openlayers.org/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Using OpenLayers with Vite</title>
+  </head>
+  <body>
+    <div id="map"></div>
+    <div id="controls">
+      <h3>Hatch Controls</h3>
+      <fieldset>
+        <legend>Polygon 1 (Red)</legend>
+        <label>
+          Angle: <input type="range" id="angle1" min="0" max="180" step="15" value="30" />
+          <span id="angle1-value">30°</span>
+        </label>
+        <label>
+          Spacing: <select id="spacing1">
+            <option value="16">16</option>
+            <option value="32">32</option>
+            <option value="64" selected>64</option>
+            <option value="128">128</option>
+          </select>
+        </label>
+        <label>
+          Line Width: <input type="range" id="lineWidth1" min="2" max="16" step="2" value="8" />
+          <span id="lineWidth1-value">8</span>
+        </label>
+        <label>
+          Color: <input type="color" id="color1" value="#d32f2f" />
+        </label>
+      </fieldset>
+      <fieldset>
+        <legend>Polygon 2 (Blue)</legend>
+        <label>
+          Angle: <input type="range" id="angle2" min="0" max="180" step="15" value="120" />
+          <span id="angle2-value">120°</span>
+        </label>
+        <label>
+          Spacing: <select id="spacing2">
+            <option value="16">16</option>
+            <option value="32">32</option>
+            <option value="64" selected>64</option>
+            <option value="128">128</option>
+          </select>
+        </label>
+        <label>
+          Line Width: <input type="range" id="lineWidth2" min="2" max="16" step="2" value="10" />
+          <span id="lineWidth2-value">10</span>
+        </label>
+        <label>
+          Color: <input type="color" id="color2" value="#1565c0" />
+        </label>
+      </fieldset>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
